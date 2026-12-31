@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "tag": "v1.5.1",
-  "publishedAt": "2026-12-31T21:03:00Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.1",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.1-android.apk",
-  "notes": "Folio v1.5.1: Fixes inline video playback on large MP4s (e.g. Google Photos ExportedMemoryVideo) with 2MB chunked RFC 7233 206 streaming, filename-extension routes, HEAD support, automatic native Capacitor fallback retry, and a crisp poster fallback card with exact error diagnostics."
+  "version": "1.5.2",
+  "tag": "v1.5.2",
+  "publishedAt": "2026-12-31T21:09:00Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.2",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.2-android.apk",
+  "notes": "Folio v1.5.2: Fixes split-screen / horizontal overflow when renaming files with long unbroken filenames (e.g. Google Photos IDs), wraps alert banners cleanly, pins File Inspector full-width on phones, plus includes all v1.5.1 inline video playback fixes (2MB chunked 206 streaming, automatic fallback & poster card)."
 }
