@@ -1,12 +1,12 @@
 {
-  "version": "1.4.3",
-  "releaseName": "Folio v1.4.3",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.4.3",
-  "publishedAt": "2026-12-31T20:16:20Z",
-  "releaseNotes": "Folio v1.4.3: Inline single-file Rename in Inspector (photos & videos), strict bounded-diameter duplicate clustering with aspect-ratio & dark-frame guards (no more unrelated Δ=19 groups), and instant zero-rate-limit Check for Updates.",
+  "version": "1.4.4",
+  "releaseName": "Folio v1.4.4",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.4.4",
+  "publishedAt": "2026-12-31T20:22:15Z",
+  "releaseNotes": "Folio v1.4.4: Single clean Settings gear icon in top bar (removed duplicate button crowding search/sort), plus inline Rename, accurate bounded-diameter duplicate clustering, crisp 540px thumbnails, video playback, and instant Check for Updates.",
   "android": {
-    "name": "Folio-v1.4.3-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.4.3-android.apk",
-    "size": 3460624
+    "name": "Folio-v1.4.4-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.4.4-android.apk",
+    "size": 3460684
   }
 }
