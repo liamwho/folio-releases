@@ -1,0 +1,12 @@
+{
+  "version": "1.4.2",
+  "releaseName": "Folio v1.4.2",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.4.2",
+  "publishedAt": "2026-12-31T19:55:10Z",
+  "releaseNotes": "Folio v1.4.2: Crisp 540px-short-edge thumbnails, in-app video playback, side-by-side duplicate compare, Android 15/16 readable status bar icons, and public in-app Check for Updates.",
+  "android": {
+    "name": "Folio-v1.4.2-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.4.2-android.apk",
+    "size": 3457668
+  }
+}
