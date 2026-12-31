@@ -1,8 +1,8 @@
 {
-  "version": "1.5.4",
-  "tag": "v1.5.4",
-  "publishedAt": "2026-12-31T21:26:00Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.4",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.4-android.apk",
-  "notes": "Folio v1.5.4: Fixes the mobile top header stretching and jumping vertically on short/empty screens (locked to a crisp 52px flex header), and adds native long-press multi-select with haptic feedback and a sticky batch action bar (Quarantine, Restore, Delete, Move to group) across both Library and Cleanup & Quarantine."
+  "version": "1.5.5",
+  "tag": "v1.5.5",
+  "publishedAt": "2026-12-31T22:50:00Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.5",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.5-android.apk",
+  "notes": "Folio v1.5.5: Locks background page scrolling globally whenever any popup, modal, or File Inspector drawer is open (preserving your exact gallery scroll position and smooth touch gestures for sliders, swipe triage, and 2x zoom panning)."
 }
