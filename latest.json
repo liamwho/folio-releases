@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "tag": "v1.5.0",
-  "publishedAt": "2026-12-31T20:46:00Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.0",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.0-android.apk",
-  "notes": "Folio v1.5.0: Smart 1-tap Rename auto-suggestions + clear button; Direct Delete in Inspector, Preview & Multi-Select + dedicated Quarantine Bin tab with single & Delete All actions; Much larger photo previews in File Inspector (tap-to-zoom) and Quick Enhance; Consolidated mobile header, decluttered photo cards, bottom-nav count badges, and full dead-space cleanup."
+  "version": "1.5.1",
+  "tag": "v1.5.1",
+  "publishedAt": "2026-12-31T21:03:00Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.1",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.1-android.apk",
+  "notes": "Folio v1.5.1: Fixes inline video playback on large MP4s (e.g. Google Photos ExportedMemoryVideo) with 2MB chunked RFC 7233 206 streaming, filename-extension routes, HEAD support, automatic native Capacitor fallback retry, and a crisp poster fallback card with exact error diagnostics."
 }
