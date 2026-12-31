@@ -1,8 +1,8 @@
 {
-  "version": "1.5.3",
-  "tag": "v1.5.3",
-  "publishedAt": "2026-12-31T21:18:00Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.3",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.3-android.apk",
-  "notes": "Folio v1.5.3: Replaces the default Capacitor placeholder app icon and splash screen with Folio's matching blue-gradient Aperture adaptive icon (including Android 13+ monochrome themed icon support & dark splash screen), plus refines mobile bottom-nav badge alignment."
+  "version": "1.5.4",
+  "tag": "v1.5.4",
+  "publishedAt": "2026-12-31T21:26:00Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.4",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.4-android.apk",
+  "notes": "Folio v1.5.4: Fixes the mobile top header stretching and jumping vertically on short/empty screens (locked to a crisp 52px flex header), and adds native long-press multi-select with haptic feedback and a sticky batch action bar (Quarantine, Restore, Delete, Move to group) across both Library and Cleanup & Quarantine."
 }
