@@ -1,8 +1,8 @@
 {
-  "version": "1.5.2",
-  "tag": "v1.5.2",
-  "publishedAt": "2026-12-31T21:09:00Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.2",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.2-android.apk",
-  "notes": "Folio v1.5.2: Fixes split-screen / horizontal overflow when renaming files with long unbroken filenames (e.g. Google Photos IDs), wraps alert banners cleanly, pins File Inspector full-width on phones, plus includes all v1.5.1 inline video playback fixes (2MB chunked 206 streaming, automatic fallback & poster card)."
+  "version": "1.5.3",
+  "tag": "v1.5.3",
+  "publishedAt": "2026-12-31T21:18:00Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v1.5.3",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v1.5.3-android.apk",
+  "notes": "Folio v1.5.3: Replaces the default Capacitor placeholder app icon and splash screen with Folio's matching blue-gradient Aperture adaptive icon (including Android 13+ monochrome themed icon support & dark splash screen), plus refines mobile bottom-nav badge alignment."
 }
