@@ -1,20 +1,20 @@
 {
-  "version": "2.0.1",
-  "tag": "v2.0.1",
-  "releaseName": "Folio v2.0.1",
-  "publishedAt": "2027-01-01T11:10:07Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.0.1",
-  "releaseNotes": "Folio v2.0.1: Persistent lifetime 'Space Won Back' counter across Library, Cleanup Dashboard & Settings (tracks reclaimed space accurately across deletes & trash restores), instant theme-aware boot splash, and live estimated time remaining (ETA) during initial library loading & background analysis.",
-  "notes": "Folio v2.0.1: Persistent lifetime 'Space Won Back' counter across Library, Cleanup Dashboard & Settings (tracks reclaimed space accurately across deletes & trash restores), instant theme-aware boot splash, and live estimated time remaining (ETA) during initial library loading & background analysis.",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.0.1-android.apk",
+  "version": "2.1.0",
+  "tag": "v2.1.0",
+  "releaseName": "Folio v2.1.0",
+  "publishedAt": "2027-01-01T11:56:07Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.1.0",
+  "releaseNotes": "Folio v2.1.0: Built-in Guide & Features Hub (? button + How-To Recipes, Gestures & Safety Promise), QR Code & 1-Tap LAN Auto-Find PC Wi-Fi Sync, Year/Month Timeline Quick-Jump bar, 'Where Is My Space Going?' Storage Breakdown Chart, clickable Offline GPS City/Trip chips, 1-tap Privacy Clean Copy (strips GPS & EXIF), Smart Video Saver (1080p/720p local compression via Media3/FFmpeg), floating Undo toast, and automatic daily update check.",
+  "notes": "Folio v2.1.0: Built-in Guide & Features Hub (? button + How-To Recipes, Gestures & Safety Promise), QR Code & 1-Tap LAN Auto-Find PC Wi-Fi Sync, Year/Month Timeline Quick-Jump bar, 'Where Is My Space Going?' Storage Breakdown Chart, clickable Offline GPS City/Trip chips, 1-tap Privacy Clean Copy (strips GPS & EXIF), Smart Video Saver (1080p/720p local compression via Media3/FFmpeg), floating Undo toast, and automatic daily update check.",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.1.0-android.apk",
   "android": {
-    "name": "Folio-v2.0.1-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.0.1-android.apk",
-    "size": 3591144
+    "name": "Folio-v2.1.0-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.1.0-android.apk",
+    "size": 5851819
   },
   "windows": {
-    "name": "Folio-2.0.1-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.0.1/Folio-2.0.1-x64-Setup.exe",
-    "size": 137071714
+    "name": "Folio-2.1.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.1.0/Folio-2.1.0-x64-Setup.exe",
+    "size": 137319395
   }
 }
