@@ -1,20 +1,19 @@
 {
-  "version": "2.1.0",
-  "tag": "v2.1.0",
-  "releaseName": "Folio v2.1.0",
-  "publishedAt": "2027-01-01T11:56:07Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.1.0",
-  "releaseNotes": "Folio v2.1.0: Built-in Guide & Features Hub (? button + How-To Recipes, Gestures & Safety Promise), QR Code & 1-Tap LAN Auto-Find PC Wi-Fi Sync, Year/Month Timeline Quick-Jump bar, 'Where Is My Space Going?' Storage Breakdown Chart, clickable Offline GPS City/Trip chips, 1-tap Privacy Clean Copy (strips GPS & EXIF), Smart Video Saver (1080p/720p local compression via Media3/FFmpeg), floating Undo toast, and automatic daily update check.",
-  "notes": "Folio v2.1.0: Built-in Guide & Features Hub (? button + How-To Recipes, Gestures & Safety Promise), QR Code & 1-Tap LAN Auto-Find PC Wi-Fi Sync, Year/Month Timeline Quick-Jump bar, 'Where Is My Space Going?' Storage Breakdown Chart, clickable Offline GPS City/Trip chips, 1-tap Privacy Clean Copy (strips GPS & EXIF), Smart Video Saver (1080p/720p local compression via Media3/FFmpeg), floating Undo toast, and automatic daily update check.",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.1.0-android.apk",
+  "version": "2.1.1",
+  "tag": "v2.1.1",
+  "publishedAt": "2027-01-01T12:08:29Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.1.1",
+  "releaseNotes": "Guide & Features modal tidy-up: full-height 2x2 mobile navigation tabs, clean non-shrinking header/footer, and tighter subtitle with zero clipping.",
+  "notes": "Guide & Features modal tidy-up: full-height 2x2 mobile navigation tabs, clean non-shrinking header/footer, and tighter subtitle with zero clipping.",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.1.1-android.apk",
   "android": {
-    "name": "Folio-v2.1.0-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.1.0-android.apk",
-    "size": 5851819
+    "name": "Folio-v2.1.1-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.1.1-android.apk",
+    "size": 5851935
   },
   "windows": {
-    "name": "Folio-2.1.0-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.1.0/Folio-2.1.0-x64-Setup.exe",
-    "size": 137319395
+    "name": "Folio-2.1.1-x64-Portable.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.1.1/Folio-2.1.1-x64-Portable.exe",
+    "size": 118065700
   }
 }
