@@ -1,20 +1,20 @@
 {
-  "version": "2.4.0",
-  "tag": "v2.4.0",
-  "releaseName": "Folio v2.4.0",
-  "publishedAt": "2027-01-01T18:31:01Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.4.0",
-  "releaseNotes": "Folio v2.4.0: Interactive Pick on Map modal inside Edit Info defaulting to free OpenStreetMap (Leaflet) with Street & Satellite layer toggle, draggable pin, on-demand OpenStreetMap place search, optional Bring-Your-Own Google Maps API key toggle in Settings (@vis.gl/react-google-maps + Places API New), 1-tap Same-Day Neighbor GPS suggestion (finds shots within ±2 hours that have GPS), Recent Locations chips, and My GPS button.",
-  "notes": "Folio v2.4.0: Interactive Pick on Map modal inside Edit Info defaulting to free OpenStreetMap (Leaflet) with Street & Satellite layer toggle, draggable pin, on-demand OpenStreetMap place search, optional Bring-Your-Own Google Maps API key toggle in Settings (@vis.gl/react-google-maps + Places API New), 1-tap Same-Day Neighbor GPS suggestion (finds shots within ±2 hours that have GPS), Recent Locations chips, and My GPS button.",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.0-android.apk",
+  "version": "2.4.1",
+  "tag": "v2.4.1",
+  "releaseName": "Folio v2.4.1",
+  "publishedAt": "2027-01-01T19:36:11Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.4.1",
+  "releaseNotes": "Folio v2.4.1: Instant local Android video playback and scrubbing (eliminates the 20-30s stall on large 60fps camera MP4s) via a dedicated localhost-only (127.0.0.1) HTTP/1.1 streaming server with 256 KB buffered reads, uncapped RFC 7233 byte ranges for instant moov atom seeking, optimized 256 KB buffered fallback interceptor, and subtle buffering indicator.",
+  "notes": "Folio v2.4.1: Instant local Android video playback and scrubbing (eliminates the 20-30s stall on large 60fps camera MP4s) via a dedicated localhost-only (127.0.0.1) HTTP/1.1 streaming server with 256 KB buffered reads, uncapped RFC 7233 byte ranges for instant moov atom seeking, optimized 256 KB buffered fallback interceptor, and subtle buffering indicator.",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.1-android.apk",
   "android": {
-    "name": "Folio-v2.4.0-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.0-android.apk",
-    "size": 5943547
+    "name": "Folio-v2.4.1-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.1-android.apk",
+    "size": 5948599
   },
   "windows": {
-    "name": "Folio-2.4.0-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.4.0/Folio-2.4.0-x64-Setup.exe",
-    "size": 138065795
+    "name": "Folio-2.4.1-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.4.1/Folio-2.4.1-x64-Setup.exe",
+    "size": 138068296
   }
 }
