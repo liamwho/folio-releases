@@ -1,20 +1,20 @@
 {
-  "version": "2.3.0",
-  "tag": "v2.3.0",
-  "releaseName": "Folio v2.3.0",
-  "publishedAt": "2027-01-01T17:35:06Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.3.0",
-  "releaseNotes": "Folio v2.3.0: Clean 3-tier Photo & Video Info Inspector (1-line tech strip with video duration, resolution, FPS, bitrate, codec/HDR or camera MP, aperture, shutter, ISO, focal length; 4 essential rows with 1-tap Open on Map link; collapsible More Details with full EXIF/audio/GPS/path/hashes; and hidden-until-tapped Edit Info panel to fix Capture Date, add GPS via offline city lookup or manual coordinates, 1-tap Strip GPS, and add custom Tags & Personal Notes), ★ Favorites & Tag filter chips in Library, on-demand ~5 ms metadata loader (zero re-index needed), and GPS/creation-date preservation when shrinking videos on Android & Windows.",
-  "notes": "Folio v2.3.0: Clean 3-tier Photo & Video Info Inspector (1-line tech strip with video duration, resolution, FPS, bitrate, codec/HDR or camera MP, aperture, shutter, ISO, focal length; 4 essential rows with 1-tap Open on Map link; collapsible More Details with full EXIF/audio/GPS/path/hashes; and hidden-until-tapped Edit Info panel to fix Capture Date, add GPS via offline city lookup or manual coordinates, 1-tap Strip GPS, and add custom Tags & Personal Notes), ★ Favorites & Tag filter chips in Library, on-demand ~5 ms metadata loader (zero re-index needed), and GPS/creation-date preservation when shrinking videos on Android & Windows.",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.3.0-android.apk",
+  "version": "2.4.0",
+  "tag": "v2.4.0",
+  "releaseName": "Folio v2.4.0",
+  "publishedAt": "2027-01-01T18:31:01Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.4.0",
+  "releaseNotes": "Folio v2.4.0: Interactive Pick on Map modal inside Edit Info defaulting to free OpenStreetMap (Leaflet) with Street & Satellite layer toggle, draggable pin, on-demand OpenStreetMap place search, optional Bring-Your-Own Google Maps API key toggle in Settings (@vis.gl/react-google-maps + Places API New), 1-tap Same-Day Neighbor GPS suggestion (finds shots within ±2 hours that have GPS), Recent Locations chips, and My GPS button.",
+  "notes": "Folio v2.4.0: Interactive Pick on Map modal inside Edit Info defaulting to free OpenStreetMap (Leaflet) with Street & Satellite layer toggle, draggable pin, on-demand OpenStreetMap place search, optional Bring-Your-Own Google Maps API key toggle in Settings (@vis.gl/react-google-maps + Places API New), 1-tap Same-Day Neighbor GPS suggestion (finds shots within ±2 hours that have GPS), Recent Locations chips, and My GPS button.",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.0-android.apk",
   "android": {
-    "name": "Folio-v2.3.0-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.3.0-android.apk",
-    "size": 5872663
+    "name": "Folio-v2.4.0-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.0-android.apk",
+    "size": 5943547
   },
   "windows": {
-    "name": "Folio-2.3.0-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.3.0/Folio-2.3.0-x64-Setup.exe",
-    "size": 137329921
+    "name": "Folio-2.4.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.4.0/Folio-2.4.0-x64-Setup.exe",
+    "size": 138065795
   }
 }
