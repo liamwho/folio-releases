@@ -1,20 +1,20 @@
 {
-  "version": "2.1.1",
-  "tag": "v2.1.1",
-  "publishedAt": "2027-01-01T12:08:29Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.1.1",
-  "releaseNotes": "Guide & Features modal tidy-up: full-height 2x2 mobile navigation tabs, clean non-shrinking header/footer, and tighter subtitle with zero clipping.",
-  "notes": "Guide & Features modal tidy-up: full-height 2x2 mobile navigation tabs, clean non-shrinking header/footer, and tighter subtitle with zero clipping.",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.1.1-android.apk",
+  "version": "2.2.0",
+  "tag": "v2.2.0",
+  "releaseName": "Folio v2.2.0",
+  "publishedAt": "2027-01-01T12:43:23Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.2.0",
+  "releaseNotes": "Folio v2.2.0: Fixed shrunk video playback (instant URL/contentUri refresh, portrait-aware Media3 scaling, AAC audio, HDR->SDR tone-mapping & pre-trash playability check), added Batch Video Shrinker (3 presets, smart selectors, auto-skip guardrails, Android Foreground Service + WakeLock & Windows FFmpeg support), and upgraded the Cleanup Dashboard with plain-English subtitles, a Shrinkable Videos card, and Review-first Old Screenshots (Smartphone icon, 30d/90d/6m/1y age selector & OCR receipt safeguard).",
+  "notes": "Folio v2.2.0: Fixed shrunk video playback (instant URL/contentUri refresh, portrait-aware Media3 scaling, AAC audio, HDR->SDR tone-mapping & pre-trash playability check), added Batch Video Shrinker (3 presets, smart selectors, auto-skip guardrails, Android Foreground Service + WakeLock & Windows FFmpeg support), and upgraded the Cleanup Dashboard with plain-English subtitles, a Shrinkable Videos card, and Review-first Old Screenshots (Smartphone icon, 30d/90d/6m/1y age selector & OCR receipt safeguard).",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.2.0-android.apk",
   "android": {
-    "name": "Folio-v2.1.1-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.1.1-android.apk",
-    "size": 5851935
+    "name": "Folio-v2.2.0-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.2.0-android.apk",
+    "size": 5859747
   },
   "windows": {
-    "name": "Folio-2.1.1-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.1.1/Folio-2.1.1-x64-Setup.exe",
-    "size": 137318519
-  },
-  "releaseName": "Folio v2.1.1"
+    "name": "Folio-2.2.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.2.0/Folio-2.2.0-x64-Setup.exe",
+    "size": 137323596
+  }
 }
