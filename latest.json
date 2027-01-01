@@ -1,20 +1,15 @@
 {
-  "version": "2.4.3",
-  "tag": "v2.4.3",
-  "releaseName": "Folio v2.4.3",
-  "publishedAt": "2027-01-01T20:46:07Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.4.3",
-  "releaseNotes": "Folio v2.4.3: Preserves exact original capture date & file modified time when shrinking videos (in-place MP4 mvhd/tkhd/mdhd timestamp patching on Android + FFmpeg creation_time metadata on Windows, also applied when editing video dates in Edit Info) and auto-heals previously shrunk videos whose Media3 encode timestamp overwrote their real capture date.",
-  "notes": "Folio v2.4.3: Preserves exact original capture date & file modified time when shrinking videos (in-place MP4 mvhd/tkhd/mdhd timestamp patching on Android + FFmpeg creation_time metadata on Windows, also applied when editing video dates in Edit Info) and auto-heals previously shrunk videos whose Media3 encode timestamp overwrote their real capture date.",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.3-android.apk",
+  "version": "2.5.0",
+  "tag": "v2.5.0",
+  "publishedAt": "2027-01-01T21:52:10Z",
+  "notes": "Readable frosted-glass thumbnail badges & video duration pills; Interactive Places Map (OpenStreetMap + Satellite default, optional Google Maps BYOK); Sticky multi-select bar with Batch Edit Info (Location, Tags, Favorites, Capture Date); Quick Enhance Crop & Flip with full EXIF & timestamp preservation on Android & Windows; 100% Windows JPEG EXIF & MP4 timestamp disk parity; 1-tap Repair Shrunk Video Dates on Disk; updated Help Guide.",
   "android": {
-    "name": "Folio-v2.4.3-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.3-android.apk",
-    "size": 5953059
+    "filename": "Folio-v2.5.0-android.apk",
+    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.5.0-android.apk"
   },
   "windows": {
-    "name": "Folio-2.4.3-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.4.3/Folio-2.4.3-x64-Setup.exe",
-    "size": 138068298
-  }
+    "filename": "Folio-2.5.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.5.0/Folio-2.5.0-x64-Setup.exe"
+  },
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.5.0"
 }
