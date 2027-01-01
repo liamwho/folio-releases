@@ -12,8 +12,9 @@
     "size": 5851935
   },
   "windows": {
-    "name": "Folio-2.1.1-x64-Portable.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.1.1/Folio-2.1.1-x64-Portable.exe",
-    "size": 118065700
-  }
+    "name": "Folio-2.1.1-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.1.1/Folio-2.1.1-x64-Setup.exe",
+    "size": 137318519
+  },
+  "releaseName": "Folio v2.1.1"
 }
