@@ -1,20 +1,20 @@
 {
-  "version": "2.2.0",
-  "tag": "v2.2.0",
-  "releaseName": "Folio v2.2.0",
-  "publishedAt": "2027-01-01T12:43:23Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.2.0",
-  "releaseNotes": "Folio v2.2.0: Fixed shrunk video playback (instant URL/contentUri refresh, portrait-aware Media3 scaling, AAC audio, HDR->SDR tone-mapping & pre-trash playability check), added Batch Video Shrinker (3 presets, smart selectors, auto-skip guardrails, Android Foreground Service + WakeLock & Windows FFmpeg support), and upgraded the Cleanup Dashboard with plain-English subtitles, a Shrinkable Videos card, and Review-first Old Screenshots (Smartphone icon, 30d/90d/6m/1y age selector & OCR receipt safeguard).",
-  "notes": "Folio v2.2.0: Fixed shrunk video playback (instant URL/contentUri refresh, portrait-aware Media3 scaling, AAC audio, HDR->SDR tone-mapping & pre-trash playability check), added Batch Video Shrinker (3 presets, smart selectors, auto-skip guardrails, Android Foreground Service + WakeLock & Windows FFmpeg support), and upgraded the Cleanup Dashboard with plain-English subtitles, a Shrinkable Videos card, and Review-first Old Screenshots (Smartphone icon, 30d/90d/6m/1y age selector & OCR receipt safeguard).",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.2.0-android.apk",
+  "version": "2.2.1",
+  "tag": "v2.2.1",
+  "releaseName": "Folio v2.2.1",
+  "publishedAt": "2027-01-01T16:18:38Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.2.1",
+  "releaseNotes": "Folio v2.2.1: Resolution- and already-shrunk-aware video savings estimator with crystal-clear Est. Space Saved / Now / After labels and plain-English advisories, fixed mid-number wrapping, and snappier instant inline video playback (preload=auto + explicit play trigger, 8 MB local range chunks, cache-busted shrunk stream URLs, fixed fallback file URL encoding, keep-original library refresh, and SQLite cache cleanup).",
+  "notes": "Folio v2.2.1: Resolution- and already-shrunk-aware video savings estimator with crystal-clear Est. Space Saved / Now / After labels and plain-English advisories, fixed mid-number wrapping, and snappier instant inline video playback (preload=auto + explicit play trigger, 8 MB local range chunks, cache-busted shrunk stream URLs, fixed fallback file URL encoding, keep-original library refresh, and SQLite cache cleanup).",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.2.1-android.apk",
   "android": {
-    "name": "Folio-v2.2.0-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.2.0-android.apk",
-    "size": 5859747
+    "name": "Folio-v2.2.1-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.2.1-android.apk",
+    "size": 5860619
   },
   "windows": {
-    "name": "Folio-2.2.0-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.2.0/Folio-2.2.0-x64-Setup.exe",
-    "size": 137323596
+    "name": "Folio-2.2.1-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.2.1/Folio-2.2.1-x64-Setup.exe",
+    "size": 137323748
   }
 }
