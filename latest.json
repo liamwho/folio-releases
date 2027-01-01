@@ -1,20 +1,20 @@
 {
-  "version": "2.4.1",
-  "tag": "v2.4.1",
-  "releaseName": "Folio v2.4.1",
-  "publishedAt": "2027-01-01T19:36:11Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.4.1",
-  "releaseNotes": "Folio v2.4.1: Instant local Android video playback and scrubbing (eliminates the 20-30s stall on large 60fps camera MP4s) via a dedicated localhost-only (127.0.0.1) HTTP/1.1 streaming server with 256 KB buffered reads, uncapped RFC 7233 byte ranges for instant moov atom seeking, optimized 256 KB buffered fallback interceptor, and subtle buffering indicator.",
-  "notes": "Folio v2.4.1: Instant local Android video playback and scrubbing (eliminates the 20-30s stall on large 60fps camera MP4s) via a dedicated localhost-only (127.0.0.1) HTTP/1.1 streaming server with 256 KB buffered reads, uncapped RFC 7233 byte ranges for instant moov atom seeking, optimized 256 KB buffered fallback interceptor, and subtle buffering indicator.",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.1-android.apk",
+  "version": "2.4.2",
+  "tag": "v2.4.2",
+  "releaseName": "Folio v2.4.2",
+  "publishedAt": "2027-01-01T20:28:18Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.4.2",
+  "releaseNotes": "Folio v2.4.2: Upfront Est. Time readout inside the Shrink Video / Batch Video Shrinker dialog (updates live per preset and video selection) plus real-time 0–100% progress bar and live countdown ETA during both single-video and batch shrinks (streamed live from Media3 Transformer on Android and FFmpeg on Windows, floating clearly above the Video Info drawer).",
+  "notes": "Folio v2.4.2: Upfront Est. Time readout inside the Shrink Video / Batch Video Shrinker dialog (updates live per preset and video selection) plus real-time 0–100% progress bar and live countdown ETA during both single-video and batch shrinks (streamed live from Media3 Transformer on Android and FFmpeg on Windows, floating clearly above the Video Info drawer).",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.2-android.apk",
   "android": {
-    "name": "Folio-v2.4.1-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.1-android.apk",
-    "size": 5948599
+    "name": "Folio-v2.4.2-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.4.2-android.apk",
+    "size": 5951135
   },
   "windows": {
-    "name": "Folio-2.4.1-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.4.1/Folio-2.4.1-x64-Setup.exe",
-    "size": 138068296
+    "name": "Folio-2.4.2-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.4.2/Folio-2.4.2-x64-Setup.exe",
+    "size": 138068583
   }
 }
