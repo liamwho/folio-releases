@@ -1,20 +1,20 @@
 {
-  "version": "2.2.1",
-  "tag": "v2.2.1",
-  "releaseName": "Folio v2.2.1",
-  "publishedAt": "2027-01-01T16:18:38Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.2.1",
-  "releaseNotes": "Folio v2.2.1: Resolution- and already-shrunk-aware video savings estimator with crystal-clear Est. Space Saved / Now / After labels and plain-English advisories, fixed mid-number wrapping, and snappier instant inline video playback (preload=auto + explicit play trigger, 8 MB local range chunks, cache-busted shrunk stream URLs, fixed fallback file URL encoding, keep-original library refresh, and SQLite cache cleanup).",
-  "notes": "Folio v2.2.1: Resolution- and already-shrunk-aware video savings estimator with crystal-clear Est. Space Saved / Now / After labels and plain-English advisories, fixed mid-number wrapping, and snappier instant inline video playback (preload=auto + explicit play trigger, 8 MB local range chunks, cache-busted shrunk stream URLs, fixed fallback file URL encoding, keep-original library refresh, and SQLite cache cleanup).",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.2.1-android.apk",
+  "version": "2.3.0",
+  "tag": "v2.3.0",
+  "releaseName": "Folio v2.3.0",
+  "publishedAt": "2027-01-01T17:35:06Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.3.0",
+  "releaseNotes": "Folio v2.3.0: Clean 3-tier Photo & Video Info Inspector (1-line tech strip with video duration, resolution, FPS, bitrate, codec/HDR or camera MP, aperture, shutter, ISO, focal length; 4 essential rows with 1-tap Open on Map link; collapsible More Details with full EXIF/audio/GPS/path/hashes; and hidden-until-tapped Edit Info panel to fix Capture Date, add GPS via offline city lookup or manual coordinates, 1-tap Strip GPS, and add custom Tags & Personal Notes), ★ Favorites & Tag filter chips in Library, on-demand ~5 ms metadata loader (zero re-index needed), and GPS/creation-date preservation when shrinking videos on Android & Windows.",
+  "notes": "Folio v2.3.0: Clean 3-tier Photo & Video Info Inspector (1-line tech strip with video duration, resolution, FPS, bitrate, codec/HDR or camera MP, aperture, shutter, ISO, focal length; 4 essential rows with 1-tap Open on Map link; collapsible More Details with full EXIF/audio/GPS/path/hashes; and hidden-until-tapped Edit Info panel to fix Capture Date, add GPS via offline city lookup or manual coordinates, 1-tap Strip GPS, and add custom Tags & Personal Notes), ★ Favorites & Tag filter chips in Library, on-demand ~5 ms metadata loader (zero re-index needed), and GPS/creation-date preservation when shrinking videos on Android & Windows.",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.3.0-android.apk",
   "android": {
-    "name": "Folio-v2.2.1-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.2.1-android.apk",
-    "size": 5860619
+    "name": "Folio-v2.3.0-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.3.0-android.apk",
+    "size": 5872663
   },
   "windows": {
-    "name": "Folio-2.2.1-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.2.1/Folio-2.2.1-x64-Setup.exe",
-    "size": 137323748
+    "name": "Folio-2.3.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.3.0/Folio-2.3.0-x64-Setup.exe",
+    "size": 137329921
   }
 }
