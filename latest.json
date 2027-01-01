@@ -1,20 +1,20 @@
 {
-  "version": "2.0.0",
-  "tag": "v2.0.0",
-  "releaseName": "Folio v2.0.0",
-  "publishedAt": "2027-01-01T10:27:08Z",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.0.0",
-  "releaseNotes": "Folio v2.0.0: Windows Desktop 50k+ engine & multi-drive dedup, 1-Tap Cleanup Overview Dashboard & 30-day Folio Trash, video-frame perceptual dedup, Android screen-off Foreground Indexing, offline GPS City/Country trip grouping, EXIF date repair, and zero-cloud Local Wi-Fi PC Sync.",
-  "notes": "Folio v2.0.0: Windows Desktop 50k+ engine & multi-drive dedup, 1-Tap Cleanup Overview Dashboard & 30-day Folio Trash, video-frame perceptual dedup, Android screen-off Foreground Indexing, offline GPS City/Country trip grouping, EXIF date repair, and zero-cloud Local Wi-Fi PC Sync.",
-  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.0.0-android.apk",
+  "version": "2.0.1",
+  "tag": "v2.0.1",
+  "releaseName": "Folio v2.0.1",
+  "publishedAt": "2027-01-01T11:10:07Z",
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.0.1",
+  "releaseNotes": "Folio v2.0.1: Persistent lifetime 'Space Won Back' counter across Library, Cleanup Dashboard & Settings (tracks reclaimed space accurately across deletes & trash restores), instant theme-aware boot splash, and live estimated time remaining (ETA) during initial library loading & background analysis.",
+  "notes": "Folio v2.0.1: Persistent lifetime 'Space Won Back' counter across Library, Cleanup Dashboard & Settings (tracks reclaimed space accurately across deletes & trash restores), instant theme-aware boot splash, and live estimated time remaining (ETA) during initial library loading & background analysis.",
+  "androidApkUrl": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.0.1-android.apk",
   "android": {
-    "name": "Folio-v2.0.0-android.apk",
-    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.0.0-android.apk",
-    "size": 3587664
+    "name": "Folio-v2.0.1-android.apk",
+    "url": "https://github.com/liamwho/folio-releases/raw/main/releases/Folio-v2.0.1-android.apk",
+    "size": 3591144
   },
   "windows": {
-    "name": "Folio-2.0.0-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.0.0/Folio-2.0.0-x64-Setup.exe",
-    "size": 137068326
+    "name": "Folio-2.0.1-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.0.1/Folio-2.0.1-x64-Setup.exe",
+    "size": 137071714
   }
 }
