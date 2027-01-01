@@ -1,15 +1,15 @@
 {
-  "version": "2.5.0",
-  "tag": "v2.5.0",
-  "publishedAt": "2027-01-01T21:52:10Z",
-  "notes": "Readable frosted-glass thumbnail badges & video duration pills; Interactive Places Map (OpenStreetMap + Satellite default, optional Google Maps BYOK); Sticky multi-select bar with Batch Edit Info (Location, Tags, Favorites, Capture Date); Quick Enhance Crop & Flip with full EXIF & timestamp preservation on Android & Windows; 100% Windows JPEG EXIF & MP4 timestamp disk parity; 1-tap Repair Shrunk Video Dates on Disk; updated Help Guide.",
+  "version": "2.6.0",
+  "tag": "v2.6.0",
+  "publishedAt": "2027-01-01T22:51:53Z",
+  "notes": "Fixed Photo Editor mobile overflow & Dark/Light chip buttons everywhere; Interactive draggable & resizable Crop frame (Free, true 1:1 square, 4:5, 3:4, 9:16, 4:3, 16:9 + Portrait/Wide swap); Before/After draggable wipe slider + Hold-to-peek Original; Straighten horizon tilt (-45°..+45°) + Flip H/V; Shadows, Highlights, Vignette & 7 Look Filters; Undo/Redo history; optional Replace Original safely to Trash (preserving Date, GPS & EXIF).",
   "android": {
-    "filename": "Folio-v2.5.0-android.apk",
-    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.5.0-android.apk"
+    "filename": "Folio-v2.6.0-android.apk",
+    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.6.0-android.apk"
   },
   "windows": {
-    "filename": "Folio-2.5.0-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.5.0/Folio-2.5.0-x64-Setup.exe"
+    "filename": "Folio-2.6.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.6.0/Folio-2.6.0-x64-Setup.exe"
   },
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.5.0"
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.6.0"
 }
