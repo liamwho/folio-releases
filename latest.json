@@ -1,15 +1,15 @@
 {
-  "version": "2.6.1",
-  "tag": "v2.6.1",
-  "publishedAt": "2027-01-02T00:22:19Z",
-  "notes": "Fixed the bottom Quarantine/Undo snackbar popup so it spans cleanly across the screen as a crisp rounded card instead of squishing text inside a narrow pill.",
+  "version": "2.7.0",
+  "tag": "v2.7.0",
+  "publishedAt": "2027-01-02T00:37:15Z",
+  "notes": "High-speed native batched Trash & Delete (~50-100x faster on thousands of files via batched SQLite transactions & chunked MediaStore rescan); Non-blocking floating progress banner with live counter, %, ETA & Stop button (saves partial progress safely); Fast batched Empty Trash, Restore All & Trash listing; Optional Skip Trash & delete permanently toggle for instant bulk cleanup on Android & Windows.",
   "android": {
-    "filename": "Folio-v2.6.1-android.apk",
-    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.6.1-android.apk"
+    "filename": "Folio-v2.7.0-android.apk",
+    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.7.0-android.apk"
   },
   "windows": {
-    "filename": "Folio-2.6.1-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.6.1/Folio-2.6.1-x64-Setup.exe"
+    "filename": "Folio-2.7.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.7.0/Folio-2.7.0-x64-Setup.exe"
   },
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.6.1"
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.7.0"
 }
