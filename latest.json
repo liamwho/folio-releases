@@ -1,21 +1,21 @@
 {
-  "version": "2.8.0",
-  "tag": "v2.8.0",
-  "releaseName": "Folio v2.8.0",
-  "publishedAt": "2027-01-02T06:44:48Z",
-  "notes": "Persistent Quarantine queue across restarts, Quarantine reason filters with filtered Delete/Restore, Folio Trash tab inside Cleanup with optional 14/30/90-day auto-empty, Hide Already Quarantined toggles on Cleanup & Duplicates, clean bottom nav badges, and 37% smaller startup JS bundle.",
-  "androidApkUrl": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.8.0-android.apk",
-  "windowsExeUrl": "https://github.com/liamwho/photo-organiser/releases/download/v2.8.0/Folio-2.8.0-x64-Setup.exe",
+  "version": "2.9.0",
+  "tag": "v2.9.0",
+  "releaseName": "Folio v2.9.0",
+  "publishedAt": "2027-01-02T10:58:26Z",
+  "notes": "Space Saver Photos (Max Space Saver & Keep Max Detail modes, Single + Batch, EXIF/GPS preserved on Android & Windows), thumbnails + tap-to-preview in Folio Trash, clickable Folio logo to return to Library, and compact 2-row Video & Photo Inspector action buttons.",
+  "androidApkUrl": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.9.0-android.apk",
+  "windowsExeUrl": "https://github.com/liamwho/photo-organiser/releases/download/v2.9.0/Folio-2.9.0-x64-Setup.exe",
   "android": {
-    "name": "Folio-v2.8.0-android.apk",
-    "filename": "Folio-v2.8.0-android.apk",
-    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.8.0-android.apk",
-    "size": 5991775
+    "name": "Folio-v2.9.0-android.apk",
+    "filename": "Folio-v2.9.0-android.apk",
+    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.9.0-android.apk",
+    "size": 6000441
   },
   "windows": {
-    "name": "Folio-2.8.0-x64-Setup.exe",
-    "filename": "Folio-2.8.0-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.8.0/Folio-2.8.0-x64-Setup.exe"
+    "name": "Folio-2.9.0-x64-Setup.exe",
+    "filename": "Folio-2.9.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.9.0/Folio-2.9.0-x64-Setup.exe"
   },
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.8.0"
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.9.0"
 }
