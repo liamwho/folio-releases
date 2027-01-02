@@ -1,15 +1,15 @@
 {
-  "version": "2.6.0",
-  "tag": "v2.6.0",
-  "publishedAt": "2027-01-01T22:51:53Z",
-  "notes": "Fixed Photo Editor mobile overflow & Dark/Light chip buttons everywhere; Interactive draggable & resizable Crop frame (Free, true 1:1 square, 4:5, 3:4, 9:16, 4:3, 16:9 + Portrait/Wide swap); Before/After draggable wipe slider + Hold-to-peek Original; Straighten horizon tilt (-45°..+45°) + Flip H/V; Shadows, Highlights, Vignette & 7 Look Filters; Undo/Redo history; optional Replace Original safely to Trash (preserving Date, GPS & EXIF).",
+  "version": "2.6.1",
+  "tag": "v2.6.1",
+  "publishedAt": "2027-01-02T00:22:19Z",
+  "notes": "Fixed the bottom Quarantine/Undo snackbar popup so it spans cleanly across the screen as a crisp rounded card instead of squishing text inside a narrow pill.",
   "android": {
-    "filename": "Folio-v2.6.0-android.apk",
-    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.6.0-android.apk"
+    "filename": "Folio-v2.6.1-android.apk",
+    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.6.1-android.apk"
   },
   "windows": {
-    "filename": "Folio-2.6.0-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.6.0/Folio-2.6.0-x64-Setup.exe"
+    "filename": "Folio-2.6.1-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.6.1/Folio-2.6.1-x64-Setup.exe"
   },
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.6.0"
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.6.1"
 }
