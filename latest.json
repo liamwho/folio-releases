@@ -1,9 +1,21 @@
 {
   "version": "2.7.1",
   "tag": "v2.7.1",
-  "publishedAt": "2027-01-02T01:11:40Z",
-  "androidUrl": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.7.1-android.apk",
-  "windowsUrl": "https://github.com/liamwho/photo-organiser/releases/download/v2.7.1/Folio-2.7.1-x64-Setup.exe",
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.7.1",
-  "notes": "Instant same-zone sharded Trash (zero cross-zone byte copying for WhatsApp/Android/media), 4-thread parallel bulk delete & empty trash, fixed ETA countdown math, and polished progress banner."
+  "releaseName": "Folio v2.7.1",
+  "publishedAt": "2027-01-02T01:12:10Z",
+  "notes": "Instant same-zone sharded Trash (zero cross-zone byte copying for WhatsApp & Android/media), 4-thread parallel bulk delete & empty trash, fixed ETA countdown math, and polished progress banner.",
+  "androidApkUrl": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.7.1-android.apk",
+  "windowsExeUrl": "https://github.com/liamwho/photo-organiser/releases/download/v2.7.1/Folio-2.7.1-x64-Setup.exe",
+  "android": {
+    "name": "Folio-v2.7.1-android.apk",
+    "filename": "Folio-v2.7.1-android.apk",
+    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.7.1-android.apk",
+    "size": 5973327
+  },
+  "windows": {
+    "name": "Folio-2.7.1-x64-Setup.exe",
+    "filename": "Folio-2.7.1-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.7.1/Folio-2.7.1-x64-Setup.exe"
+  },
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.7.1"
 }
