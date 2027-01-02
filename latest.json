@@ -1,21 +1,21 @@
 {
-  "version": "2.10.1",
-  "tag": "v2.10.1",
-  "releaseName": "Folio v2.10.1",
-  "publishedAt": "2027-01-02T12:36:15Z",
-  "notes": "Zero-jump floating mobile multi-select tray (docks above bottom nav so long-pressing a photo never shifts the grid or triggers Android's Copy/Select All menu on filter pills, while keeping OCR text, filenames, EXIF/GPS details, notes, and inputs 100% copyable), plus 10-second auto-close status banners with a bottom countdown bar, Pause/Resume button, compact X close button, and pinned error alerts.",
-  "androidApkUrl": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.10.1-android.apk",
-  "windowsExeUrl": "https://github.com/liamwho/photo-organiser/releases/download/v2.10.1/Folio-2.10.1-x64-Setup.exe",
+  "version": "2.11.0",
+  "tag": "v2.11.0",
+  "releaseName": "Folio v2.11.0",
+  "publishedAt": "2027-01-02T13:30:10Z",
+  "notes": "Complete Places & Trips UI/UX redesign (1-row header with <- Library, dedicated full-height Trips & GPS tabs with zero Leaflet zoom overlap, floating filter chips, tapping Library tab or Folio logo always returns to Grid, and Smart Shrink strips for BOTH Videos & Photos inside Place Sheets, Trip Cards, and the In-Place Viewer), plus 100% local About Me & Home Bases (optional First-Load card + Settings -> About Me editor with Primary Home, multiple Frequent Bases, configurable Home Radius slider, Space Saver Style preset, and Home GPS Privacy Guard).",
+  "androidApkUrl": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.11.0-android.apk",
+  "windowsExeUrl": "https://github.com/liamwho/photo-organiser/releases/download/v2.11.0/Folio-2.11.0-x64-Setup.exe",
   "android": {
-    "name": "Folio-v2.10.1-android.apk",
-    "filename": "Folio-v2.10.1-android.apk",
-    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.10.1-android.apk",
-    "size": 6011401
+    "name": "Folio-v2.11.0-android.apk",
+    "filename": "Folio-v2.11.0-android.apk",
+    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.11.0-android.apk",
+    "size": 6020193
   },
   "windows": {
-    "name": "Folio-2.10.1-x64-Setup.exe",
-    "filename": "Folio-2.10.1-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.10.1/Folio-2.10.1-x64-Setup.exe"
+    "name": "Folio-2.11.0-x64-Setup.exe",
+    "filename": "Folio-2.11.0-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.11.0/Folio-2.11.0-x64-Setup.exe"
   },
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.10.1"
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.11.0"
 }
