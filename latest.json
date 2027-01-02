@@ -1,21 +1,21 @@
 {
-  "version": "2.7.1",
-  "tag": "v2.7.1",
-  "releaseName": "Folio v2.7.1",
-  "publishedAt": "2027-01-02T01:12:10Z",
-  "notes": "Instant same-zone sharded Trash (zero cross-zone byte copying for WhatsApp & Android/media), 4-thread parallel bulk delete & empty trash, fixed ETA countdown math, and polished progress banner.",
-  "androidApkUrl": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.7.1-android.apk",
-  "windowsExeUrl": "https://github.com/liamwho/photo-organiser/releases/download/v2.7.1/Folio-2.7.1-x64-Setup.exe",
+  "version": "2.7.2",
+  "tag": "v2.7.2",
+  "releaseName": "Folio v2.7.2",
+  "publishedAt": "2027-01-02T06:29:21Z",
+  "notes": "Live remaining vs quarantined counts on Cleanup & Duplicates cards, smart Open Quarantine buttons, always-visible Quarantine jump bar, wrapped mobile Quarantined badges, and accurate newly-quarantined banner counts.",
+  "androidApkUrl": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.7.2-android.apk",
+  "windowsExeUrl": "https://github.com/liamwho/photo-organiser/releases/download/v2.7.2/Folio-2.7.2-x64-Setup.exe",
   "android": {
-    "name": "Folio-v2.7.1-android.apk",
-    "filename": "Folio-v2.7.1-android.apk",
-    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.7.1-android.apk",
-    "size": 5973327
+    "name": "Folio-v2.7.2-android.apk",
+    "filename": "Folio-v2.7.2-android.apk",
+    "url": "https://raw.githubusercontent.com/liamwho/folio-releases/main/releases/Folio-v2.7.2-android.apk",
+    "size": 5974555
   },
   "windows": {
-    "name": "Folio-2.7.1-x64-Setup.exe",
-    "filename": "Folio-2.7.1-x64-Setup.exe",
-    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.7.1/Folio-2.7.1-x64-Setup.exe"
+    "name": "Folio-2.7.2-x64-Setup.exe",
+    "filename": "Folio-2.7.2-x64-Setup.exe",
+    "url": "https://github.com/liamwho/photo-organiser/releases/download/v2.7.2/Folio-2.7.2-x64-Setup.exe"
   },
-  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.7.1"
+  "releaseUrl": "https://github.com/liamwho/folio-releases/releases/tag/v2.7.2"
 }
